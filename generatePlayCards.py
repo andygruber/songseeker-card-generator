@@ -13,9 +13,15 @@ from io import BytesIO
 
 
 def generate_qr_code(url, file_path, icon_path, icon_image_cache={}):
+    # Use higher error correction when the URL is set (not None)
+    if url is None:
+        error_correction = qrcode.constants.ERROR_CORRECT_Q
+    else:
+        error_correction = qrcode.constants.ERROR_CORRECT_H
+
     qr = qrcode.QRCode(
         version=1,
-        error_correction=qrcode.constants.ERROR_CORRECT_Q,
+        error_correction=error_correction,
         box_size=10,
         border=4,
     )
