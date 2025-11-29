@@ -30,21 +30,21 @@ pip install -r requirements.txt
 To run the script, use the following command:
 
 ```bash
-python card_generator.py <input_csv_path> <output_pdf_path>
+python generatePlayCards.py <input_csv_path> <output_pdf_path>
 ```
 
 ### Example
 
 ```bash
-python card_generator.py data/example-youtube-songs.csv example.pdf
+python generatePlayCards.py data/example-youtube-songs.csv example.pdf
 ```
 
 You can also add an icon to the card by using the `--icon` flag:
 ```bash
 # Add icon from a url
-python card_generator.py data/example-youtube-songs.csv example.pdf --icon https://github.com/andygruber/songseeker/blob/main/icons/icon-96x96.png?raw=true
+python generatePlayCards.py data/example-youtube-songs.csv example.pdf --icon https://github.com/andygruber/songseeker/blob/main/icons/icon-96x96.png?raw=true
 # Add icon from a local file
-python card_generator.py data/example-youtube-songs.csv example.pdf --icon ../songseeker/icons/icon-96x96.png
+python generatePlayCards.py data/example-youtube-songs.csv example.pdf --icon ../songseeker/icons/icon-96x96.png
 ```
 
 
